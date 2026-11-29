@@ -1,1 +1,4 @@
 aryan/
+build/
+*.egg-info/
+__pycache__/
