@@ -2,3 +2,4 @@ aryan/
 build/
 *.egg-info/
 __pycache__/
+logs/
